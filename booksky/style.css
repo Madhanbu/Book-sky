@@ -1,0 +1,176 @@
+*{
+    padding: 0%;
+    margin:0%;
+}
+
+body{
+    font-family:bold;
+    font-size :20px;
+    
+}
+p{
+    font-size:18px;
+}
+.Booksky{
+    background-color:rgb(201, 43, 69);
+    padding:10px;
+    
+}
+.container{
+    padding: 20px;
+   
+    
+}
+h5{
+   color: rgb(201, 43, 69);; 
+}
+.book-container{
+    background-color: black;
+    color:white;
+    width:30%;
+    padding-top:5px;
+    padding-left:15px;
+    padding-right:15px;
+    border-radius:10px;
+    display:inline-block;
+    margin-top:25px;
+    margin-bottom:25px;
+    margin-left:25px;
+    margin-right:25px;
+    vertical-align: top;
+
+
+}
+.book-container button{
+color: rgb(161, 17, 29);
+background-color:rgb(201, 43, 69);
+border-radius:20px;
+border:none;
+padding:11px;
+margin-bottom: 10px;
+}
+
+.book-container button:hover{
+    color:black;
+  }
+  
+.popup{
+    background-color:black;
+    opacity:0.8;
+    position:absolute;
+    height:100%;
+    width:100% ;
+    top:0;
+    display:none;
+    
+}
+#add-new{
+    border-radius:100%;
+    padding-left:25px;
+    padding-right:25px;
+    padding-top:20px;
+    padding-bottom:20px;
+    background-color: rgb(201, 43, 69);
+    border:none;
+    position:fixed;
+    right:50px;
+    bottom:30px;
+} 
+.small-container{
+    width:30%;
+    height:30%;
+    top:0%;
+    border-radius:15px;
+    position:absolute;
+    background-color:rgb(201, 43, 69); 
+    margin-left:50%;
+    margin-top:15%;
+    padding:20px;
+    display:none;
+
+}
+.small-container input{
+   background:transparent;
+   border:none;
+   border-bottom:solid;
+   width:100%;
+   font-size:15px;
+}
+.small-container textarea{
+    background:transparent;
+    border:solid;
+    width:100%;
+    font-size:15px;
+    margin-top:10px;
+   padding:5px;
+ }
+ .small-container textarea::placeholder{
+    color:black;
+ }
+ .small-container input::placeholder{
+    color:black;
+ }
+#add-button{
+    background-color:black;
+    color:white;
+    padding:10px;
+    border-radius:10px;
+    border:none;
+}
+#cancel-button{
+    background-color:black;
+    color:white;
+    padding:10px;
+    border-radius:10px;
+    border:none;
+}
+button{
+    cursor:pointer;
+}
+
+#alldelete{
+    border-radius:100%;
+    padding-left:25px;
+    padding-right:25px;
+    padding-top:20px;
+    padding-bottom:20px;
+    background-color: rgb(201, 43, 69);
+    border:none;
+    position:fixed;
+    right:150px;
+    bottom:30px;
+}
+@media screen and (min-width:900px) {
+    .book-container{
+            
+            width:23%;
+
+    }
+
+
+  }
+  @media screen and (max-width:900px) {
+    .book-container{
+            width:35%;
+           
+    }
+
+
+  }
+ 
+    
+
+  @media screen and (max-width:700px) {
+    .Booksky{
+        text-align:center;
+    }
+    
+    .book-container{
+        display: block;
+        width:70%;
+        align-items:center;
+        margin-right:25px;
+        margin:25px auto;
+    }
+
+  }
